@@ -1,0 +1,97 @@
+.kcgform-fields-area-wrapper {
+    display: grid;
+    grid-template-columns: repeat(6, calc(16% - 9px));
+    grid-gap: 15px;
+}
+.kcgform-field-wrapper {
+    grid-column-start: 1;
+    grid-column-end: 7;
+}
+.kcgform-one-half.kcgform-first {
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.kcgform-one-half.kcgform-second {
+    grid-column-start: 4;
+    grid-column-end: 7;
+}
+.kcgform-first.kcgform-one-third {
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+.kcgform-two-third.kcgform-second {
+    grid-column-start: 3;
+    grid-column-end: 7;
+}
+.kcgform-one-third.kcgform-second {
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
+.kcgform-one-third.kcgform-third {
+    grid-column-start: 5;
+    grid-column-end: 7;
+}
+.kcgform-two-third.kcgform-first.reverse {
+    grid-column-start: 1;
+    grid-column-end: 5;
+}
+.kcgform-one-third.kcgform-second.reverse {
+    grid-column-start: 5;
+    grid-column-end: 7;
+}
+.kcgform-field-wrapper label.error {
+    display: block;
+    font-weight: 400;
+    color: #f00f00;
+    line-height: 25px;
+    margin: 0;
+}
+.kcgform-field-wrapper label {
+    margin-right: 15px;
+}
+.kcgform-field-input {
+    border: 1px solid #cccccc;
+    padding: 10px 15px;
+}
+.kcgform-submit-button-wrappers {
+    display: flex;
+    flex-flow: wrap;
+    align-items: center;
+}
+.kcgform-submit-button-wrappers .kcgform-custom-button-submission {
+    margin-right: 15px;
+}
+.kcgform-submit {
+    margin-top: 20px;
+}
+.kcgform-btn {
+    min-width: 100px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #222222;
+    padding: 10px 15px;
+}
+
+
+/*NAME FIELD*/
+.kcgform-name-wrapper {
+    display: flex;
+    flex-flow: wrap;
+    justify-content: space-between;
+}
+.kcgform-name-wrapper > div {
+    width: 33%;
+}
+
+/*PHONE FIELD*/
+.iti__flag-container {
+    height: 37px;
+}
+
+/*EMAIL FIELD*/
+.kcgform-validate-email {
+    display: block;
+    width: 100%;
+}

@@ -1,0 +1,23 @@
+{
+  "name": "KCG Form",
+  "slug": "kcgform.php",
+  "author": "<a href='https://kingscrestglobal.com/'>KCG</a>",
+  "author_profile": "#",
+  "version": "1.2.5",
+  "comment1": "For updating the plugin, please change the version name here with the latest version name of your plugin.",
+  "comment2": "Also, in kcgform.php change the Version name and change define KCGFORM_VERSION to the latest version of your plugin.",
+  "download_url": "https://kingscrestglobal.com/wp-content/uploads/KCG-Dashboard-Updater/kcgform.zip",
+  "requires": "4.9",
+  "tested": "5.9",
+  "requires_php": "5.6",
+  "last_updated": "2024-09-09 09:50:00 pm",
+  "sections": {
+    "description": "This simple plugin does nothing, only gets updates from a custom server",
+    "installation": "Click the activate button and that's it.",
+    "changelog": "<h4>1.2.5 –  06 September 2024</h4><ul><li>Add conditional notification features</li><li>Update version</li><li>Release new version v1.2.5</li></ul>"
+  },
+  "banners": {
+    "low": "https://kingscrestglobal.com/wp-content/uploads/updater/banner-772x250.jpg",
+    "high": "https://kingscrestglobal.com/wp-content/uploads/updater/banner-1544x500.jpg"
+  }
+}
